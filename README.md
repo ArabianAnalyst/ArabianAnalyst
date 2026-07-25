@@ -1,6 +1,6 @@
 # ARABA
 
-**Forward Deployed Founder. One operator, an AI machine, building the infrastructure categories where AI touches money and memory.**
+**Forward Deployed Engineer. One operator, an AI machine, building the infrastructure categories where AI touches money and memory.**
 
 The machine does the hands now. It writes, it builds, it ships. My job is to map the system it runs, and to answer for what it does with your money and your memory. The human in the compute layer.
 
